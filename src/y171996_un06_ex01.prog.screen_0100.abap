@@ -1,0 +1,8 @@
+PROCESS BEFORE OUTPUT.
+"-- Status & Title
+MODULE STATUS_0100.
+
+PROCESS AFTER INPUT.
+" -- Exit command
+MODULE exit AT EXIT-COMMAND.
+MODULE user_command_0100.
